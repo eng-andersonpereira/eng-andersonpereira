@@ -1,6 +1,6 @@
 <h1 align="center">👋 Olá, eu sou Anderson Pereira</h1>
 
-<h3 align="center">🎓 Estudante de Engenharia de Software | 💻 Desenvolvedor Full Stack em formação</h3>
+<h3 align="center">🎓 Estudante de Engenharia de Software | 🐍 Automação e dados com Python | 💻 Full Stack em formação</h3>
 
 ---
 
@@ -18,54 +18,56 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:ff0000&height=250&section=header&text=Anderson%20Pereira&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer&descAlignY=75"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:ff0000&height=250&section=header&text=Anderson%20Pereira&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Automação%20|%20Dados%20|%20Full%20Stack&descAlignY=75"/>
 </p>
 
 ---
 
 ## 🚀 Sobre mim
 
-🎓 Atualmente estou no **3º semestre de Engenharia de Software**  
-💻 Estudando desenvolvimento **Full Stack** paralelamente  
+📍 Itabuna/BA
+🎓 Concluí o **3º semestre de Engenharia de Software** e sigo para o 4º
+💻 Estudando desenvolvimento **Full Stack** em paralelo
 
-💡 Minha jornada na programação começou com curiosidade e hoje se tornou um objetivo profissional claro:  
-👉 **trabalhar como desenvolvedor e construir soluções reais através da tecnologia**
+🚚 Fui motorista de caminhão e sushiman. Hoje trabalho com projetos de redes de energia rural e uso a programação para **automatizar o meu próprio trabalho**.
 
-📚 Tecnologias que estou estudando:
-- HTML & CSS (base sólida)
-- Git & GitHub (versionamento)
-- JavaScript (em evolução)
-- Python (pela faculdade)
+👉 Meu foco: **resolver problemas reais com código**, de automação de processos a tratamento de dados.
 
 ---
 
 ## 🧠 Mentalidade
 
-- 🔥 Disciplina diária para evolução  
-- 🚀 Aprender construindo projetos reais  
-- 🧩 Resolver problemas com código  
-- 💼 Foco em entrar no mercado de tecnologia  
+- 🔥 Disciplina diária para evolução
+- 🚀 Aprender construindo projetos reais
+- 🧩 Identificar tarefas manuais e automatizar
+- ✅ Validar os resultados antes de entregar
 
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,js,react,nodejs,mysql,html,css,git,github,vscode" />
 </p>
+
+- **Python + pandas**: automação, tratamento e análise de dados
+- **JavaScript, React e Node.js**: aplicações web
+- **SQL (MySQL)**: modelagem e manipulação de dados
+- **Git & GitHub**: versionamento
 
 ---
 
 ## 💼 Projetos em Destaque
 
-### 🌦️ App de Previsão do Tempo
-Aplicação que consome API para mostrar dados climáticos em tempo real.
+### 📊 [Relatório Mensal de Entregas](https://github.com/eng-andersonpereira/relatorio-producao)
+Script em **Python e pandas** que lê as exportações mensais de projetos, trata os dados, detecta erros (encontrou um valor que inflaria um mês em 500 km) e gera um relatório em Excel automaticamente.
 
-### ✅ To-Do List
-Sistema de organização de tarefas com foco em produtividade.
+### 🗂️ [Cadastro de Projetos](https://github.com/eng-andersonpereira/cadastro-projetos)
+Sistema em **React** que uso no meu trabalho para cadastrar projetos, dar baixa nas entregas e acompanhar a produção mensal com gráfico e meta. Reduziu cerca de 40 minutos por projeto.
+🔗 [Ver online](https://cadastro-projetos.vercel.app)
 
-### 🏭 Sistema para Retífica
-Projeto voltado para gerenciamento, aplicando lógica real de negócio.
+### 💱 [Conversor de Moedas](https://github.com/eng-andersonpereira/conversor-de-moedas)
+Conversor com **cotação ao vivo** consumindo API REST (AwesomeAPI).
 
 ---
 
@@ -86,25 +88,17 @@ Projeto voltado para gerenciamento, aplicando lógica real de negócio.
 
 ---
 
-## 📈 Atividade
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=eng-andersonpereira&theme=github-compact&color=ff0000&line=ff0000&point=ffffff"/>
-</p>
-
----
-
 ## 🎯 Objetivos
 
-🚀 Conseguir minha primeira oportunidade como desenvolvedor  
-💼 Atuar profissionalmente como Full Stack Developer  
-📈 Evoluir continuamente minhas habilidades técnicas  
+🚀 Conseguir minha primeira oportunidade como desenvolvedor
+🐍 Atuar com automação de processos e dados
+📈 Evoluir continuamente minhas habilidades técnicas
 
 ---
 
 ## 📫 Contato
 
-📧 Email: eng.andersonpereira.soft@gmail.com  
+📧 Email: eng.andersonpereira.soft@gmail.com
 
 ---
 
